@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR" data-recy-theme="day">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recy Network &amp; cRECY — Turismo Limpo e Independente | Clean Tourism</title>
+    <meta
+      name="description"
+      content="Descubra como a Rede Recy e o cRECY ajudam destinos turísticos a se manterem limpos de forma independente, simples e dentro da lei brasileira. / Learn how Recy Network & cRECY keep touristic destinations clean."
+    />
+    <link rel="icon" type="image/png" href="/assets/detrash-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Red+Hat+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('recy_lp_theme');
+          var theme = t === 'night' ? 'night' : 'day';
+          document.documentElement.setAttribute('data-recy-theme', theme);
+          document.documentElement.style.colorScheme = theme === 'day' ? 'light' : 'dark';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
