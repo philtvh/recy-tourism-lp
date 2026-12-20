@@ -160,7 +160,7 @@ export const CONTENT: Record<Lang, PageContent> = {
       title: 'Reciclagem e compostagem que vira ',
       titleHighlight: 'valor real para o nosso destino',
       lead:
-        'A Rede Recy é uma ferramenta digital gratuita criada para conectar quem separa resíduos, quem recicla ou composta, quem confere a reciclagem e quem quer ver praias, trilhas e ruas sempre limpas. Sem burocracia e sem termos complicados: cada quilo de lixo reciclado e comprovado geram moedas que fortalecem a própria comunidade.',
+        'A Rede Recy é uma ferramenta digital gratuita criada para conectar quem separa resíduos, quem recicla ou composta, quem confere a reciclagem e quem quer ver praias, trilhas e ruas sempre limpas. Sem burocracia e sem termos complicados: cada quilo de lixo reciclado e comprovado gera moedas que fortalecem a própria comunidade.',
       ctaPrimary: 'Começar no app.recy.life',
       ctaSecondary: 'Ver como funciona na prática',
       visualBadge: 'Impacto ambiental comprovado',
@@ -185,7 +185,7 @@ export const CONTENT: Record<Lang, PageContent> = {
         },
         {
           title: 'Recompensa que fica na cidade',
-          body: 'Depois de validado, o trabalho conjunto gera cRECY — uma moeda digital que pode ser usada no comércio local ou trocado por reais.'
+          body: 'Depois de validado, o trabalho conjunto gera cRECY — uma moeda digital que pode ser usada no comércio local ou trocada por reais.'
         }
       ]
     },
@@ -226,7 +226,7 @@ export const CONTENT: Record<Lang, PageContent> = {
         {
           id: 'collect',
           step: 'Passo 1',
-          title: 'Coleta,Compostagem e Reciclagem',
+          title: 'Coleta, Compostagem e Reciclagem',
           shortDesc: 'Resíduos saem das praias e ruas',
           detail:
             'Catadores, cooperativas e moradores recolhem e transformam os resíduos em coisas boas. Ao registrar e validar o peso no app, recebem cRECY como recompensa direta.'
@@ -253,7 +253,7 @@ export const CONTENT: Record<Lang, PageContent> = {
           title: 'Destino Limpo e Autônomo',
           shortDesc: 'O ciclo se repete sem depender de fora',
           detail:
-            'Com o comércio cutilizandoo cRECY facilmente de forma local e a demanda dos turistas crescendo, o incentivo para reciclar continua vivo o ano todo.'
+            'Com o comércio utilizando o cRECY facilmente de forma local e a demanda dos turistas crescendo, o incentivo para reciclar continua vivo o ano todo.'
         }
       ]
     },
@@ -356,7 +356,7 @@ export const CONTENT: Record<Lang, PageContent> = {
           id: 'validate',
           tabLabel: '3. Validar Relatórios',
           badge: 'Para validadores independentes',
-          headline: 'Confira as evidências e libere as produção das moedas com um toque',
+          headline: 'Confira as evidências e libere a produção das moedas com um toque',
           summary:
             'Validadores (auditores) são pessoas ou instituições de confiança que conferem os relatórios enviados para garantir honestidade total.',
           steps: [
@@ -568,44 +568,44 @@ export const CONTENT: Record<Lang, PageContent> = {
       s4: 'Take Part'
     },
     section1: {
-      eyebrow: '1 • Recy Network in plain English',
-      title: 'Recycled waste turned into ',
+      eyebrow: 'The Recy Network',
+      title: 'Recycling and composting turned into ',
       titleHighlight: 'real value for our destination',
       lead:
-        'The Recy Network is a free digital tool built to connect people who sort and collect waste, local validators who verify the work, and anyone who wants spotless beaches, trails, and streets. No confusing tech talk: every verified kilogram of recycled waste earns cRECY rewards that stay right inside the community.',
+        'The Recy Network is a free digital tool built to connect people who sort waste, those who recycle or compost it, those who verify recycling, and anyone who wants spotless beaches, trails, and streets. No bureaucracy and no complicated jargon: every verified kilogram of recycled waste generates coins that strengthen the community itself.',
       ctaPrimary: 'Start at app.recy.life',
-      ctaSecondary: 'See how it works in 4 steps',
+      ctaSecondary: 'See how it works in practice',
       visualBadge: 'Verified environmental impact',
       visualEquationLeft: '1 kg of recycled waste',
       visualEquationRight: 'Public proof + cRECY reward',
       visualCaption:
         'Runs straight in your phone browser — no heavy app downloads and no technical background required.',
       visualStats: [
-        { value: '100%', label: 'Transparent & verified locally' },
+        { value: '100%', label: 'Transparent & verified in the community' },
         { value: '$0 fees', label: 'To create your wallet in the app' },
         { value: 'Local', label: 'Value circulates in town businesses' }
       ],
-      pillarsTitle: 'How the Recy Network works in 3 simple ideas:',
+      pillarsTitle: 'How the Recy Network works in a simple way:',
       pillars: [
         {
           title: 'Recycling with real proof',
-          body: 'Residents, waste collectors, and co-ops gather plastic, aluminum cans, glass, cardboard, or organics and log the weight with a quick phone photo.'
+          body: 'Residents, waste collectors, and co-ops gather plastic, aluminum, glass, cardboard, or organics and log the weight of what was made from them using a phone video or an invoice.'
         },
         {
-          title: 'Checked by trusted locals',
-          body: 'Approved local validators inspect the photo and weight so everyone knows the recycling genuinely took place.'
+          title: 'Verified independently',
+          body: 'Independent validators check the video or invoice along with the reported weight, ensuring the recycling genuinely took place.'
         },
         {
           title: 'Rewards that stay in town',
-          body: 'Once verified, the effort earns cRECY — a clean digital currency that can be spent at local shops or traded directly for Brazilian Reais.'
+          body: 'Once validated, this joint effort generates cRECY — a digital currency that can be spent at local businesses or exchanged for Brazilian Reais.'
         }
       ]
     },
     section2: {
-      eyebrow: '2 • cRECY for Clean Tourism',
+      eyebrow: 'The Currency of Sustainable Tourism',
       title: 'A locally independent way to keep our destination clean year-round',
       lead:
-        'Touristic destinations rely on healthy nature, yet peak seasons often bring overflow trash and stretched budgets. cRECY gives the town its own self-sustaining engine by uniting everyday local commerce with voluntary tourist support.',
+        'Touristic destinations rely on clean nature to give everyone a great experience, yet peak seasons often bring overflow trash and stretched budgets. cRECY solves this with local autonomy, uniting the town’s economy with visitors’ care.',
       independenceCalloutTitle: 'Why does cRECY create local independence?',
       independenceCalloutBody:
         'The community does not have to wait for outside grants, slow bureaucracy, or one-off sponsors. Every time someone recycles, accepts, or acquires cRECY, resources are generated and circulate locally — continuously funding a cleaner town.',
@@ -616,32 +616,32 @@ export const CONTENT: Record<Lang, PageContent> = {
           body: 'When residents, collectors, and local shops use cRECY day to day, keeping the destination clean becomes local income and keeps money circulating in town.',
           bullets: [
             'Collectors and residents earn cRECY for verified recycling.',
-            'Bakeries, markets, guesthouses, restaurants, and tour guides accept cRECY via QR Code.',
-            'Businesses can spend cRECY with local partners or sell it directly peer-to-peer (P2P) for Pix/Reais.'
+            'Bakeries, markets, guesthouses, restaurants, and tour guides accept cRECY at checkout via QR Code.',
+            'Businesses can use cRECY with other local partners or sell it directly via Pix or credit card.'
           ]
         },
         {
           tag: 'With visitors',
           title: 'Voluntary impact contribution from tourists',
-          body: 'Travelers love pristine beaches, waterfalls, and streets — and love knowing their trip left the place better. With cRECY, tourists choose to support cleanup voluntarily with full transparency.',
+          body: 'Travelers love pristine beaches, rivers, and streets — and love contributing transparently even more. With cRECY, visitors support keeping the destination clean because they want to, seeing real results.',
           bullets: [
-            'Not a mandatory fee or hidden tax: it is a voluntary, positive impact contribution.',
-            'Tourists can buy cRECY directly from local shops or inside the app.',
-            'They can spend it at participating local businesses or hold it as real proof of the nature they helped protect.'
+            'Not a mandatory fee or tax: it is a voluntary gesture of positive impact.',
+            'Tourists can buy cRECY directly from local businesses or inside the app.',
+            'They can spend it at participating local businesses or keep it as real proof of their support for local nature.'
           ]
         }
       ],
       loopTitle: 'The Clean Destination Loop',
-      loopSubtitle: 'Tap each step to see how cRECY keeps the town clean independently:',
+      loopSubtitle: 'Tap each step to see how cRECY keeps everything running independently:',
       loopHint: 'Click each step below',
       loopNodes: [
         {
           id: 'collect',
           step: 'Step 1',
-          title: 'Collect & Recycle',
+          title: 'Collection, Composting & Recycling',
           shortDesc: 'Waste leaves beaches and streets',
           detail:
-            'Collectors, cooperatives, and residents gather and sort recyclables. Once logged and verified in the app, they receive cRECY directly.'
+            'Collectors, cooperatives, and residents gather waste and turn it into useful things. Once the weight is logged and verified in the app, they receive cRECY as a direct reward.'
         },
         {
           id: 'local',
@@ -649,23 +649,23 @@ export const CONTENT: Record<Lang, PageContent> = {
           title: 'Spend Locally',
           shortDesc: 'cRECY buys everyday goods & meals',
           detail:
-            'People who earned cRECY spend it on groceries, meals, tours, and everyday services at local participating businesses.'
+            'People who earned cRECY spend it on groceries, meals, services, and everyday products at local businesses that accept cRECY.'
         },
         {
           id: 'tourist',
           step: 'Step 3',
           title: 'Voluntary Tourist Support',
-          shortDesc: 'Visitors invest in a cleaner trip',
+          shortDesc: 'Visitors invest in a cleaner destination',
           detail:
-            'Tourists voluntarily buy cRECY from local shops (via Pix or cash) or in the app, turning travel goodwill into direct local funding.'
+            'Tourists buy cRECY directly from local businesses, making a voluntary impact contribution that flows straight into the local economy.'
         },
         {
           id: 'clean',
           step: 'Step 4',
           title: 'Self-Sustaining Clean Town',
-          shortDesc: 'The loop runs all year on its own',
+          shortDesc: 'The loop repeats without outside reliance',
           detail:
-            'Because businesses easily turn cRECY into Reais and visitors keep supporting the cause, recycling stays rewarded every single month.'
+            'With local businesses easily using cRECY locally and tourist demand growing, the incentive to recycle stays alive all year long.'
         }
       ]
     },
@@ -673,10 +673,10 @@ export const CONTENT: Record<Lang, PageContent> = {
       eyebrow: '3 • Easy Guide to app.recy.life',
       title: 'How to use app.recy.life on Light Mode',
       lead:
-        'You do not need to be tech-savvy to use the Recy Network. The app includes Light Mode, designed to hide complex menus and show only the simple buttons you actually need.',
+        'You do not need to be tech-savvy to use the Recy Network. The app includes Light Mode, designed specifically to leave only the simple everyday buttons on your screen.',
       lightModeBannerTitle: 'First step: tap the "Light" button in the top bar',
       lightModeBannerBody:
-        'Open app.recy.life on your phone and tap "Light" in the top bar (next to "Standard"). Outdoors in bright sunlight? Tap the sun icon (Day Mode) for a crisp, easy-to-read white screen.',
+        'Open app.recy.life on your phone and tap "Light" in the top bar (next to "Standard"). Outdoors in bright sunlight on the street or beach? Tap the sun icon (Day Mode) too for a crisp, easy-to-read white screen.',
       lightModeSwitchLabel: 'Light',
       standardSwitchLabel: 'Standard',
       tabs: [
@@ -686,7 +686,7 @@ export const CONTENT: Record<Lang, PageContent> = {
           badge: 'Takes 2 minutes • Free',
           headline: 'Create your digital wallet using just your email',
           summary:
-            'Your wallet is your personal digital account where cRECY is safely stored. On app.recy.life, you set it up straight from your browser — no extra apps needed.',
+            'Your wallet is your personal digital account where your cRECYs are safely stored and where you can receive and send cRECYs. On app.recy.life, you create everything straight from your phone without installing anything.',
           steps: [
             {
               number: '1',
@@ -700,18 +700,18 @@ export const CONTENT: Record<Lang, PageContent> = {
             },
             {
               number: '3',
-              title: 'Pick your role and choose a safe password',
-              body: 'Select how you participate (Resident/Generator, Recycler, or Auditor) and set a password of at least 8 characters that only you know.'
+              title: 'Pick your role and create a safe password',
+              body: 'Select how you participate (Business/Generator, Recycler, or Auditor) and set a password of at least 8 characters that only you know.'
             },
             {
               number: '4',
               title: 'Save your recovery email',
-              body: 'The app sends a personal recovery link to your inbox. Keep that email and your password somewhere safe — only you control your wallet!'
+              body: 'The app sends a recovery link to your inbox. Keep that email and your password somewhere safe — only you can access your wallet!'
             }
           ],
-          tipTitle: 'Simple security tip',
+          tipTitle: 'Important security tip',
           tipBody:
-            'Your wallet is self-custodial — neither Recy nor any bank can lock or touch your balance. Just keep your password written down somewhere safe.',
+            'Your wallet belongs solely to you (self-custodial). Neither Recy nor any bank can touch your balance or block your account — so write your password down somewhere safe.',
           mockup: {
             screenTitle: 'app.recy.life • Light Mode',
             activeTabLabel: 'Create Wallet',
@@ -726,14 +726,14 @@ export const CONTENT: Record<Lang, PageContent> = {
           id: 'report',
           tabLabel: '2. Generate Reports',
           badge: 'For collectors & recyclers',
-          headline: 'Log recycled kilos with a quick photo from your phone',
+          headline: 'Log recycled kilos with a video or invoice',
           summary:
-            'Every recycling batch becomes a simple report with the material type, weight in kilograms, and a photo showing proof of the work.',
+            'Every delivery or recycled batch becomes a simple report showing the material type, whether it was recycled or composted, the weight in kilograms, and a video or invoice proving the work.',
           steps: [
             {
               number: '1',
               title: 'Request the Recycler role in "Join Network"',
-              body: 'In Light Mode, open the "Join Network" tab and apply as a Waste Treatment Agent (Recycler / Collector). A local coordinator approves your access.'
+              body: 'In Light Mode, open "Join Network" and apply as a Waste Treatment Agent (Recycler / Collector / Composter). A coordinator approves your access.'
             },
             {
               number: '2',
@@ -742,68 +742,68 @@ export const CONTENT: Record<Lang, PageContent> = {
             },
             {
               number: '3',
-              title: 'Pick the material and type the weight (kg)',
-              body: 'Select what you collected (PET plastic, aluminum cans, glass, cardboard, organics, etc.) and enter the total weight in kilograms.'
+              title: 'Pick the material and enter the weight (kg)',
+              body: 'Select what was recycled (plastic, metal, glass, paper, organics, textiles, etc.) and enter how many kilograms were weighed after processing.'
             },
             {
               number: '4',
-              title: 'Attach a photo or scale ticket and submit',
-              body: 'Snap a clear photo of the materials on the scale or upload your weighing slip, then tap submit. Your report goes straight to local validation!'
+              title: 'Attach the video or receipt and submit',
+              body: 'Record a video of the post-recycled product on the scale or attach the invoice / weighing ticket / receipt, then tap submit. Your report enters the validation queue!'
             }
           ],
-          tipTitle: 'Clear photos mean faster approval',
+          tipTitle: 'A clear, complete video ensures approval',
           tipBody:
-            'A bright photo showing the sorted waste and scale reading (or co-op weighing receipt) helps local validators approve your report right away.',
+            'A good video showing what was produced from the material and the weight on the scale (or the outgoing sales invoice) helps the validator approve it quickly.',
           mockup: {
             screenTitle: 'app.recy.life • Light Mode',
             activeTabLabel: 'New Recy Report',
-            primaryLabel: 'Material: PET Bottles + Aluminum',
-            secondaryLabel: 'Total weight: 42 kg • Photo attached ✓',
-            highlightPill: 'Waiting for local check',
+            primaryLabel: 'Material: Plastic',
+            secondaryLabel: 'Post-treatment weight: 42 kg • Video attached ✓',
+            highlightPill: 'Awaiting verification',
             actionButton: 'Submit Recycling Report',
-            helperNote: 'Logged with date, weight & visual proof'
+            helperNote: 'Logged with date, weight & proof'
           }
         },
         {
           id: 'validate',
           tabLabel: '3. Validate Reports',
-          badge: 'For local validators',
-          headline: 'Review the photo proof and release rewards in one tap',
+          badge: 'For independent validators',
+          headline: 'Review the evidence and release coin production in one tap',
           summary:
-            'Validators (auditors) are trusted local associations, co-ops, or community leaders who double-check reports to keep the system honest for everyone.',
+            'Validators (auditors) are trusted individuals or institutions who review submitted reports to ensure complete honesty.',
           steps: [
             {
               number: '1',
               title: 'Apply as an Auditor in "Join Network"',
-              body: 'Trusted local organizations or community leaders request the "Auditor" role right inside the Join Network tab.'
+              body: 'Companies, NGOs, institutes, or local partners request the "Auditor" role right inside the Join Network tab.'
             },
             {
               number: '2',
               title: 'Open "Validation Dashboard"',
-              body: 'In Light Mode, every pending report waiting for review appears neatly inside your "Validation Dashboard".'
+              body: 'In Light Mode, every pending report waiting for review appears clearly inside your "Validation Dashboard".'
             },
             {
               number: '3',
-              title: 'Inspect the details and photo evidence',
-              body: 'Tap a report to view the submitted weighing photo or receipt and make sure the material type and weight match.'
+              title: 'Review the details and evidence',
+              body: 'Tap the report to open the attached video or document and make sure the material and kilograms match what was reported.'
             },
             {
               number: '4',
-              title: 'Tap "Validate" to approve',
-              body: 'When everything checks out, confirm validation. The system records the verified impact permanently and unlocks the cRECY reward automatically!'
+              title: 'Tap "Validate" to confirm',
+              body: 'When everything checks out, confirm validation. The system records the verified impact permanently and produces the cRECYs automatically!'
             }
           ],
-          tipTitle: 'Built on local trust',
+          tipTitle: 'Trust built in the community',
           tipBody:
-            'If a photo is blurry or a weight looks wrong, the validator can decline or ask for a clearer upload — keeping the entire network trustworthy.',
+            'If a video is unclear or the weight has an error, the validator can reject it or request a fix — keeping the network 100% trustworthy for everyone.',
           mockup: {
             screenTitle: 'app.recy.life • Light Mode',
             activeTabLabel: 'Validation Dashboard',
             primaryLabel: 'Report #104 • 42 kg PET Plastic',
-            secondaryLabel: 'Evidence: Scale photo verified ✓',
-            highlightPill: 'Ready to unlock cRECY',
+            secondaryLabel: 'Evidence: Video verified ✓',
+            highlightPill: 'Ready to generate cRECY',
             actionButton: 'Validate Report ✓',
-            helperNote: 'Reward released automatically once confirmed'
+            helperNote: 'Coins released after your confirmation'
           }
         },
         {
@@ -812,7 +812,7 @@ export const CONTENT: Record<Lang, PageContent> = {
           badge: 'Easy as Pix at the counter',
           headline: 'Accept cRECY by QR Code & sell P2P right from your phone',
           summary:
-            'Taking cRECY at your shop feels just like showing a Pix QR Code. And selling your cRECY directly (P2P) to tourists or locals takes seconds.',
+            'Accepting cRECY at your business is as easy as showing a Pix QR Code. And selling your cRECYs directly to tourists or locals (P2P) takes just 3 minutes.',
           steps: [
             {
               number: '1',
@@ -826,18 +826,18 @@ export const CONTENT: Record<Lang, PageContent> = {
             },
             {
               number: '3',
-              title: 'To sell P2P: check the rate and confirm Pix/cash first',
-              body: 'When a tourist or local buyer wants to purchase your cRECY, agree on the Reais amount using the live converter and confirm their Pix or cash first.'
+              title: 'To sell P2P: agree on the amount and confirm Pix first',
+              body: 'When a tourist or local buyer wants to purchase your cRECYs, check the live BRL rate in the converter and wait for Pix confirmation or cash in hand.'
             },
             {
               number: '4',
               title: 'Send cRECY in seconds via "Send"',
-              body: 'Once you receive the Pix or cash, open your wallet in the app, tap "Send", scan the buyer’s QR Code, and confirm. Direct, instant, no middlemen!'
+              body: 'With Pix confirmed, open your wallet in the app, tap "Send", scan the buyer’s QR Code after they generate their wallet, and confirm. Simple, direct, and with no middlemen!'
             }
           ],
           tipTitle: 'Golden rule at the counter (P2P)',
           tipBody:
-            'When selling cRECY peer-to-peer, always confirm the Pix hit your bank account (or cash is in hand) before tapping Send — just like any regular shop sale.',
+            'When selling cRECY peer-to-peer, always confirm the Pix hit your bank account (or cash is in hand) before sending the cRECYs — just like any regular shop sale.',
           mockup: {
             screenTitle: 'app.recy.life • Light Mode',
             activeTabLabel: 'BRL / USD ↔ cRECY Converter',
@@ -853,7 +853,7 @@ export const CONTENT: Record<Lang, PageContent> = {
         eyebrow: 'Safety & Brazilian Regulation for Businesses',
         title: 'Accepting and selling cRECY P2P as a business is safe and within Brazilian regulation',
         lead:
-          'Many guesthouse, restaurant, and shop owners hesitate because they think digital tokens are legally gray or complex. In Brazil, the legal framework is clear and straightforward for everyday businesses:',
+          'Many guesthouse, restaurant, and shop owners hesitate because they think digital currency is complicated or outside the law. In Brazil, the rules already exist and are simple for local businesses:',
         points: [
           {
             badge: 'Law No. 14.478/2022',
@@ -861,29 +861,29 @@ export const CONTENT: Record<Lang, PageContent> = {
             body: 'Brazil’s Virtual Assets Framework (Lei nº 14.478/2022) and Civil Code allow any individual or registered business (CNPJ) to accept digital assets for goods/services and sell their own assets directly peer-to-peer (P2P).'
           },
           {
-            badge: 'No bank/exchange license',
-            title: 'Your shop does NOT become a crypto exchange',
-            body: 'Special Central Bank authorization (PSAV/VASP) applies only to exchanges or intermediaries holding/brokering assets for third parties. A local hotel, café, or shop accepting cRECY and selling its own cRECY to tourists or locals needs no financial license.'
+            badge: 'No bank license needed',
+            title: 'Your business does NOT need special licenses for this',
+            body: 'Special Central Bank authorization (PSAV/VASP) is only required for exchanges that intermediate third-party funds. A guesthouse, restaurant, or shop accepting cRECY from customers and selling its cRECYs to tourists or locals needs no banking license.'
           },
           {
             badge: 'Receita Federal • DeCripto',
             title: 'Simple bookkeeping & R$ 35,000/month P2P threshold',
-            body: 'Simply issue your normal Nota Fiscal (invoice) in Reais (BRL) for the item/service sold, using the live rate shown in the app. Under Brazil’s Federal Revenue rules (DeCripto — IN RFB nº 2.291/2025), monthly P2P self-reporting is only required if off-exchange volume exceeds R$ 35,000 in a calendar month.'
+            body: 'Simply issue your normal Nota Fiscal (invoice) in Reais (BRL) for the item or service sold, using the live rate shown in the app. Under Brazil’s Federal Revenue rules (DeCripto — IN RFB nº 2.291/2025), monthly P2P self-reporting is only required if off-exchange volume exceeds R$ 35,000 in a single month.'
           },
           {
             badge: 'Counter-level safety',
-            title: 'Self-custody, full audit trail & zero chargebacks',
-            body: 'Only you hold the keys to your wallet in app.recy.life. By confirming Pix or cash before transferring cRECY in a P2P sale, you avoid chargebacks, cut card-terminal fees, and keep a permanent transaction log ready for your accountant.'
+            title: 'Self-custody, saved history & zero chargebacks',
+            body: 'Only you control your wallet in app.recy.life. By confirming Pix before transferring cRECY in a P2P sale, you avoid chargebacks, eliminate card-terminal fees, and keep a public transaction log ready for your accountant.'
           }
         ],
-        summaryStepsTitle: 'Simple 3-point business compliance checklist:',
+        summaryStepsTitle: 'Simple 3-point checklist for peace of mind:',
         summarySteps: [
           'Issue your regular Nota Fiscal in BRL whenever a customer pays for a product or service in cRECY.',
-          'When selling your cRECY P2P for Pix or cash, verify payment first and save the Pix/sale receipt.',
+          'When selling your cRECYs P2P for Pix or cash, confirm payment first and save the receipt.',
           'Share your app transaction history with your accountant at month-end (monthly DeCripto filing only applies above R$ 35,000/month in P2P volume).'
         ],
         disclaimer:
-          'Educational guide for local businesses. For high transaction volumes or tax rules tailored to your specific CNPJ regime (MEI, Simples Nacional, etc.), always check with your accountant.'
+          'Educational guide to make day-to-day life easier for small and medium businesses. For high volumes or rules tailored to your specific CNPJ tax regime (MEI, Simples Nacional, Lucro Presumido), always check with your accountant.'
       }
     },
     section4: {
