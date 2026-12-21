@@ -158,7 +158,7 @@ export const CONTENT: Record<Lang, PageContent> = {
     section1: {
       eyebrow: 'A Rede Recy',
       title: 'Reciclagem e compostagem que vira ',
-      titleHighlight: 'valor real para o nosso destino',
+      titleHighlight: 'valor real para o seu destino turístico',
       lead:
         'A Rede Recy é uma ferramenta digital gratuita criada para conectar quem separa resíduos, quem recicla ou composta, quem confere a reciclagem e quem quer ver praias, trilhas e ruas sempre limpas. Sem burocracia e sem termos complicados: cada quilo de lixo reciclado e comprovado gera moedas que fortalecem a própria comunidade.',
       ctaPrimary: 'Começar no app.recy.life',
