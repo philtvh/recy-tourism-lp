@@ -15,7 +15,6 @@ import type { PageContent } from '../data/content';
 import {
   DEFAULT_COMMUNITY_SHEET_ID,
   fetchCommunityMembers,
-  getCommunitySheetEditUrl,
   normalizeContactUrl,
   type CommunityMember
 } from '../services/communitySheet';
@@ -53,13 +52,11 @@ export const CommunityDirectory: React.FC<CommunityDirectoryProps> = ({ copy }) 
   }, [loadMembers]);
 
   const cityOptions = useMemo(() => {
-    const counts = new Map<string, number>();
+    const uniqueCities = new Set<string>();
     for (const m of members) {
-      counts.set(m.city, (counts.get(m.city) || 0) + 1);
+      uniqueCities.add(m.city);
     }
-    return Array.from(counts.entries())
-      .sort((a, b) => a[0].localeCompare(b[0], 'pt-BR'))
-      .map(([city, count]) => ({ city, count }));
+    return Array.from(uniqueCities).sort((a, b) => a.localeCompare(b, 'pt-BR'));
   }, [members]);
 
   const filteredMembers = useMemo(() => {
@@ -167,12 +164,10 @@ export const CommunityDirectory: React.FC<CommunityDirectoryProps> = ({ copy }) 
               value={selectedCity}
               onChange={(e) => setSelectedCity(e.target.value)}
             >
-              <option value="ALL">
-                {copy.allCitiesOption} ({members.length})
-              </option>
-              {cityOptions.map((opt) => (
-                <option key={opt.city} value={opt.city}>
-                  {opt.city} ({opt.count})
+              <option value="ALL">{copy.allCitiesOption}</option>
+              {cityOptions.map((city) => (
+                <option key={city} value={city}>
+                  {city}
                 </option>
               ))}
             </select>
@@ -392,24 +387,6 @@ export const CommunityDirectory: React.FC<CommunityDirectoryProps> = ({ copy }) 
           })}
         </div>
       )}
-
-      {/* Sheet Live Source Footer Note */}
-      <div className="community-source-note">
-        <span>
-          <BrandSafeText text={copy.liveSheetNote} />
-        </span>
-        {DEFAULT_COMMUNITY_SHEET_ID !== '__RECY_COMMUNITY_SHEET_ID__' && (
-          <a
-            href={getCommunitySheetEditUrl(DEFAULT_COMMUNITY_SHEET_ID)}
-            target="_blank"
-            rel="noreferrer"
-            className="community-sheet-link brand-heading"
-          >
-            <span>{copy.openSheetLabel}</span>
-            <ExternalLink size={13} />
-          </a>
-        )}
-      </div>
     </div>
   );
 };

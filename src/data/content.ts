@@ -139,8 +139,6 @@ export interface PageContent {
     retryButton: string;
     emptyTitle: string;
     emptyBody: string;
-    liveSheetNote: string;
-    openSheetLabel: string;
   };
   section4: {
     eyebrow: string;
@@ -527,13 +525,11 @@ export const CONTENT: PageContent = {
     loadingText: 'Carregando membros da Comunidade Recy...',
     errorTitle: 'Não foi possível carregar a lista agora',
     errorBody:
-      'Verifique sua conexão ou tente atualizar em alguns segundos para puxar os dados da planilha Recy Community Members.',
+      'Verifique sua conexão ou tente atualizar em alguns segundos para carregar os locais ativos da rede.',
     retryButton: 'Tentar novamente',
     emptyTitle: 'Nenhum local encontrado com esses filtros',
     emptyBody:
-      'Tente selecionar outra cidade ou limpar os filtros para ver todos os membros ativos da rede.',
-    liveSheetNote: 'Lista atualizada automaticamente pela planilha Google Sheets "Recy Community Members".',
-    openSheetLabel: 'Ver planilha'
+      'Tente selecionar outra cidade ou limpar os filtros para ver todos os membros ativos da rede.'
   },
   section4: {
     eyebrow: 'Faça Parte',

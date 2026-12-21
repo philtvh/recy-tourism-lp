@@ -1690,29 +1690,6 @@ button {
   color: var(--text-muted);
 }
 
-.community-source-note {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.65rem;
-  font-size: 0.84rem;
-  color: var(--text-faint);
-  padding-top: 0.25rem;
-}
-
-.community-sheet-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  color: var(--accent-text);
-  font-weight: 700;
-}
-
-.community-sheet-link:hover {
-  text-decoration: underline;
-}
-
 /* Loading skeletons */
 @keyframes pulseSkeleton {
   0%,
