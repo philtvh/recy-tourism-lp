@@ -605,7 +605,6 @@ export const CONTENT: PageContent = {
     linksTitle: 'Acesso rápido',
     communityTitle: 'Comunidade DeTrash / Recy',
     appLink: 'Aplicativo Recy (app.recy.life)',
-    stakingLink: 'Staking cRECY (staking.recy.life)',
     copyright: 'Rede Recy • Feito para pessoas reais cuidarem de lugares reais.'
   }
 };
