@@ -32,11 +32,22 @@
           var theme = t === 'night' ? 'night' : 'day';
           document.documentElement.setAttribute('data-recy-theme', theme);
           document.documentElement.style.colorScheme = theme === 'day' ? 'light' : 'dark';
+
+          var params = new URLSearchParams(window.location.search);
+          var urlLang = params.get('lang');
+          if (urlLang === 'en') {
+            localStorage.setItem('recy_lp_lang', 'en');
+            document.cookie = 'googtrans=/pt/en; path=/';
+          } else if (urlLang === 'pt') {
+            localStorage.setItem('recy_lp_lang', 'pt');
+            document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+          }
         } catch (e) {}
       })();
     </script>
   </head>
   <body>
+    <div id="google_translate_element" class="gt-hidden-host" aria-hidden="true"></div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

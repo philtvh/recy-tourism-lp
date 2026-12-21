@@ -81,7 +81,43 @@ html {
   font-size: 16px;
 }
 
+/* Keep Google Translate widget active yet invisible and suppress default top toolbar/tooltips */
+.gt-hidden-host {
+  position: fixed !important;
+  top: -9999px !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.skiptranslate,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+html,
 body {
+  top: 0 !important;
+}
+
+body {
+  position: static !important;
   margin: 0;
   font-family: 'Atkinson Hyperlegible', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   background-color: var(--bg-page);
@@ -1282,7 +1318,445 @@ button {
 }
 
 /* ==========================================================================
-   Section 4: Invitation to Take Part (Deep Recy Navy Anchor)
+   Section 4: Live Recy Community Directory (Google Sheets)
+   ========================================================================== */
+
+.community-directory {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.community-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.community-toolbar-left,
+.community-toolbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.community-filter-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.05rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.community-filter-toggle:hover {
+  border-color: var(--recy-emerald);
+  color: var(--accent-text);
+}
+
+.community-filter-toggle.is-active {
+  background: var(--recy-emerald);
+  border-color: var(--recy-emerald);
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(1, 167, 91, 0.22);
+}
+
+.community-filter-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.community-results-meta {
+  font-size: 0.93rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.community-clear-btn,
+.community-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.52rem 0.88rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-base);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.community-clear-btn:hover,
+.community-refresh-btn:hover:not(:disabled) {
+  border-color: var(--accent-border);
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+
+.community-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+@keyframes spinIcon {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.icon-spin {
+  animation: spinIcon 0.9s linear infinite;
+}
+
+.community-filter-panel {
+  display: grid;
+  grid-template-columns: minmax(210px, 280px) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: end;
+  background: var(--bg-card);
+  border: 1.5px solid var(--accent-border);
+  border-radius: 20px;
+  padding: 1.25rem 1.4rem;
+  box-shadow: var(--shadow-card);
+}
+
+.community-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.community-filter-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.community-city-select {
+  width: 100%;
+  padding: 0.68rem 0.9rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-subcard);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.16s ease;
+}
+
+.community-city-select:focus {
+  border-color: var(--recy-emerald);
+}
+
+.community-action-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.community-action-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.62rem 0.95rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-base);
+  background: var(--bg-subcard);
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.community-action-pill:hover {
+  border-color: var(--accent-border);
+  color: var(--accent-text);
+}
+
+.community-action-pill.is-active {
+  background: var(--recy-emerald);
+  border-color: var(--recy-emerald);
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(1, 167, 91, 0.22);
+}
+
+.pill-mini-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  color: inherit;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.community-action-pill.is-active .pill-mini-count {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.member-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-base);
+  border-radius: 20px;
+  padding: 1.4rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;
+  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.member-card:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-elevated);
+}
+
+.member-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+.member-category-chip {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: var(--chip-bg);
+  border: 1px solid var(--border-base);
+  padding: 0.2rem 0.62rem;
+  border-radius: 999px;
+}
+
+.member-city-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.member-card-name {
+  margin: 0;
+  font-size: 1.18rem;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.member-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.member-role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.62rem;
+  border-radius: 999px;
+}
+
+.member-role-badge.badge-generate {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border: 1px solid var(--accent-border);
+}
+
+.member-role-badge.badge-buy {
+  background: var(--info-bg);
+  color: var(--info-text);
+  border: 1px solid var(--info-border);
+}
+
+.member-role-badge.badge-use {
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  border: 1px solid var(--warn-border);
+}
+
+.member-card-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.member-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--border-base);
+  font-size: 0.82rem;
+}
+
+.member-address {
+  color: var(--text-faint);
+}
+
+.member-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  color: var(--accent-text);
+  font-weight: 700;
+}
+
+.member-contact-link:hover {
+  text-decoration: underline;
+}
+
+.community-state-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--bg-card);
+  border: 1.5px dashed var(--border-strong);
+  border-radius: 18px;
+  padding: 1.5rem;
+}
+
+.community-state-icon {
+  color: var(--accent-text);
+  flex-shrink: 0;
+}
+
+.community-state-box > div {
+  flex: 1 1 260px;
+}
+
+.community-state-box strong {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.community-state-box p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.community-source-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  font-size: 0.84rem;
+  color: var(--text-faint);
+  padding-top: 0.25rem;
+}
+
+.community-sheet-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--accent-text);
+  font-weight: 700;
+}
+
+.community-sheet-link:hover {
+  text-decoration: underline;
+}
+
+/* Loading skeletons */
+@keyframes pulseSkeleton {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.member-card-skeleton {
+  min-height: 210px;
+}
+
+.skeleton-line {
+  border-radius: 8px;
+  background: var(--bg-inset);
+  animation: pulseSkeleton 1.3s ease-in-out infinite;
+}
+
+.skeleton-short {
+  width: 45%;
+  height: 16px;
+}
+
+.skeleton-title {
+  width: 78%;
+  height: 22px;
+}
+
+.skeleton-body {
+  width: 100%;
+  height: 54px;
+}
+
+.skeleton-body-sm {
+  width: 60%;
+  height: 16px;
+  margin-top: auto;
+}
+
+/* ==========================================================================
+   Section 5: Invitation to Take Part (Deep Recy Navy Anchor)
    ========================================================================== */
 
 .join-section {
@@ -1547,7 +2021,12 @@ button {
     grid-template-columns: 1fr;
   }
 
-  .pillars-grid {
+  .pillars-grid,
+  .community-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .community-filter-panel {
     grid-template-columns: 1fr;
   }
 

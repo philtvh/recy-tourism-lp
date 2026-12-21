@@ -1,1 +1,1 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/components/LightModeGuide.tsx","./src/components/RecyLogos.tsx","./src/data/content.ts","./src/theme/colorTheme.ts"],"version":"5.9.3"}
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/BrandSafeText.tsx","./src/components/CommunityDirectory.tsx","./src/components/LightModeGuide.tsx","./src/components/RecyLogos.tsx","./src/data/content.ts","./src/services/communitySheet.ts","./src/theme/colorTheme.ts","./src/utils/googleTranslate.ts"],"version":"5.9.3"}
