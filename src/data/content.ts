@@ -162,7 +162,7 @@ export const CONTENT: Record<Lang, PageContent> = {
       lead:
         'A Rede Recy é uma ferramenta digital gratuita criada para conectar quem separa resíduos, quem recicla ou composta, quem confere a reciclagem e quem quer ver praias, trilhas e ruas sempre limpas. Sem burocracia e sem termos complicados: cada quilo de lixo reciclado e comprovado gera moedas que fortalecem a própria comunidade.',
       ctaPrimary: 'Começar no app.recy.life',
-      ctaSecondary: 'Ver como funciona na prática',
+      ctaSecondary: 'Como funciona na prática',
       visualBadge: 'Impacto ambiental comprovado',
       visualEquationLeft: '1 kg de resíduo reciclado',
       visualEquationRight: 'Registro público + recompensa em cRECY',
