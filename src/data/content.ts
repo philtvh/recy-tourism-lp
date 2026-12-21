@@ -158,7 +158,6 @@ export interface PageContent {
     linksTitle: string;
     communityTitle: string;
     appLink: string;
-    stakingLink: string;
     copyright: string;
   };
 }
@@ -283,8 +282,8 @@ export const CONTENT: PageContent = {
     ]
   },
   section3: {
-    eyebrow: 'Guia Fácil do app.recy.life',
-    title: 'Como usar o app.recy.life no Modo Light',
+    eyebrow: 'Guia Fácil do App',
+    title: 'Como usar o app no Modo Light',
     lead:
       'Você não precisa ser "da tecnologia" para usar a Rede Recy. O aplicativo tem o Modo Light, feito justamente para deixar na tela apenas os botões simples do dia a dia.',
     lightModeBannerTitle: 'Primeiro passo: ative o botão "Light" no topo da tela',
@@ -464,7 +463,7 @@ export const CONTENT: PageContent = {
     ],
     compliance: {
       eyebrow: 'Segurança e Lei Brasileira para Comércios',
-      title: 'Aceitar e vender cRECY P2P no seu negócio é seguro e está dentro da lei brasileira',
+      title: 'Aceitar e vender cRECY no seu negócio é seguro e está dentro da lei brasileira',
       lead:
         'Muitos donos de pousada, restaurante ou loja têm receio por achar que "moeda digital" é complicada ou fora da lei. No Brasil, as regras já existem e são simples para o comércio local:',
       points: [
