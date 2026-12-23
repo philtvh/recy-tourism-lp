@@ -173,7 +173,7 @@ export const CONTENT: PageContent = {
   meta: {
     dayLabel: 'Modo Dia',
     nightLabel: 'Modo Noite',
-    openApp: 'Abrir app.recy.life'
+    openApp: 'Abrir App'
   },
   nav: {
     s1: 'Rede Recy',
@@ -188,7 +188,7 @@ export const CONTENT: PageContent = {
     titleHighlight: 'valor real para o seu destino turístico',
     lead:
       'A Rede Recy é uma ferramenta digital gratuita criada para conectar quem separa resíduos, quem recicla ou composta, quem confere a reciclagem e quem quer ver praias, trilhas e ruas sempre limpas. Sem burocracia e sem termos complicados: cada quilo de lixo reciclado e comprovado gera moedas que fortalecem a própria comunidade.',
-    ctaPrimary: 'Começar no app.recy.life',
+    ctaPrimary: 'Começar no App',
     ctaSecondary: 'Como funciona na prática',
     ctaWhatsappBot: 'Falar com o D Bot no WhatsApp',
     visualBadge: 'Impacto ambiental comprovado',
@@ -292,7 +292,7 @@ export const CONTENT: PageContent = {
       'Você não precisa ser "da tecnologia" para usar a Rede Recy. O aplicativo tem o Modo Light, feito justamente para deixar na tela apenas os botões simples do dia a dia.',
     lightModeBannerTitle: 'Primeiro passo: ative o botão "Light" no topo da tela',
     lightModeBannerBody:
-      'Ao abrir app.recy.life no celular, toque em "Light" na barra superior (ao lado de "Padrão"). Se estiver sob o sol na rua ou na praia, toque também no ícone do sol (Modo Dia) para deixar o fundo clarinho e fácil de ler.',
+      'Ao abrir o App no celular, toque em "Light" na barra superior (ao lado de "Padrão"). Se estiver sob o sol na rua ou na praia, toque também no ícone do sol (Modo Dia) para deixar o fundo clarinho e fácil de ler.',
     lightModeSwitchLabel: 'Light',
     standardSwitchLabel: 'Padrão',
     tabs: [
@@ -302,11 +302,11 @@ export const CONTENT: PageContent = {
         badge: 'Leva 2 minutos • Grátis',
         headline: 'Crie sua carteira digital usando apenas seu e-mail',
         summary:
-          'Sua carteira é como uma conta digital só sua onde ficam guardados seus cRECYs e onde você pode receber e enviar cRECYs. No app.recy.life, você cria tudo direto pelo celular sem precisar instalar nada.',
+          'Sua carteira é como uma conta digital só sua onde ficam guardados seus cRECYs e onde você pode receber e enviar cRECYs. No App, você cria tudo direto pelo celular sem precisar instalar nada.',
         steps: [
           {
             number: '1',
-            title: 'Acesse app.recy.life e ative o Modo Light',
+            title: 'Acesse o App e ative o Modo Light',
             body: 'Abra o site no navegador do seu celular (Chrome ou Safari) e toque em "Light" no canto superior.'
           },
           {
@@ -329,7 +329,7 @@ export const CONTENT: PageContent = {
         tipBody:
           'Sua carteira é só sua (autocustodial). Nem a Recy nem nenhum banco pode mexer no seu saldo ou bloquear sua conta — por isso, anote sua senha em um lugar seguro.',
         mockup: {
-          screenTitle: 'app.recy.life • Modo Light',
+          screenTitle: 'App • Modo Light',
           activeTabLabel: 'Criar Carteira',
           primaryLabel: 'Seu e-mail: maria@pousada.com.br',
           secondaryLabel: 'Senha da carteira: ••••••••••',
@@ -371,7 +371,7 @@ export const CONTENT: PageContent = {
         tipBody:
           'Um bom vídeo mostrando o que foi produzido com o material e o peso na balança (ou a nota fiscal de saída) ajuda o validador a aprovar rapidinho.',
         mockup: {
-          screenTitle: 'app.recy.life • Modo Light',
+          screenTitle: 'App • Modo Light',
           activeTabLabel: 'Novo Relatório Recy',
           primaryLabel: 'Material: Plástico',
           secondaryLabel: 'Peso pós tratamento: 42 kg • Vídeo anexado ✓',
@@ -413,7 +413,7 @@ export const CONTENT: PageContent = {
         tipBody:
           'Se algum vídeo estiver ilegível ou com erro no peso, o validador pode rejeitar ou pedir correção — mantendo a rede 100% confiável para todos.',
         mockup: {
-          screenTitle: 'app.recy.life • Modo Light',
+          screenTitle: 'App • Modo Light',
           activeTabLabel: 'Dashboard de Validação',
           primaryLabel: 'Relatório #104 • 42 kg de Plástico PET',
           secondaryLabel: 'Evidência: Vídeo conferido ✓',
@@ -455,7 +455,7 @@ export const CONTENT: PageContent = {
         tipBody:
           'Na venda direta (P2P), sempre confirme primeiro que o Pix caiu na sua conta bancária (ou o dinheiro está na mão) antes de enviar os cRECYs — igual em qualquer venda do comércio.',
         mockup: {
-          screenTitle: 'app.recy.life • Modo Light',
+          screenTitle: 'App • Modo Light',
           activeTabLabel: 'Conversor BRL ↔ cRECY',
           primaryLabel: 'Valor da venda: R$ 100,00',
           secondaryLabel: 'Cotação ao vivo exibida na hora',
@@ -489,7 +489,7 @@ export const CONTENT: PageContent = {
         {
           badge: 'Segurança no caixa',
           title: 'Autocustódia, histórico salvo e zero estorno',
-          body: 'Apenas você controla sua carteira no app.recy.life. Recebendo o Pix antes de transferir o cRECY no P2P, você evita estornos (chargeback), elimina taxas de maquininha e tem todo o histórico registrado de forma pública para repassar facilmente ao seu contador.'
+          body: 'Apenas você controla sua carteira no App. Recebendo o Pix antes de transferir o cRECY no P2P, você evita estornos (chargeback), elimina taxas de maquininha e tem todo o histórico registrado de forma pública para repassar facilmente ao seu contador.'
         }
       ],
       summaryStepsTitle: 'Checklist simples de 3 pontos para o empresário dormir tranquilo:',
@@ -545,10 +545,10 @@ export const CONTENT: PageContent = {
         roleLabel: 'Moradores & Catadores',
         title: 'Recicle e gere renda local',
         description:
-          'Separe os resíduos de casa ou registre suas coletas no app.recy.life para transformar limpeza em cRECY na sua carteira.',
+          'Separe os resíduos de casa ou registre suas coletas no App para transformar limpeza em cRECY na sua carteira.',
         ctaLabel: 'Criar minha carteira grátis',
         checklist: [
-          'Abra app.recy.life no celular e ative o Modo Light.',
+          'Abra o App no celular e ative o Modo Light.',
           'Crie sua carteira em 2 minutos usando seu e-mail.',
           'Peça o perfil de Reciclador na aba "Participar" (se faz coletas) ou entregue a um ponto parceiro.'
         ]
@@ -561,7 +561,7 @@ export const CONTENT: PageContent = {
           'Atraia turistas que valorizam sustentabilidade, aceite cRECY por QR Code sem taxas de maquininha e ofereça cRECY P2P aos seus hóspedes e clientes.',
         ctaLabel: 'Preparar meu comércio',
         checklist: [
-          'Crie a carteira do seu negócio em app.recy.life no Modo Light.',
+          'Crie a carteira do seu negócio no App no Modo Light.',
           'Use o Conversor BRL ↔ cRECY do Dashboard para gerar seu QR Code de pagamento.',
           'Conte aos clientes e hóspedes que seu negócio apoia o destino limpo aceitando e oferecendo cRECY!'
         ]
@@ -574,7 +574,7 @@ export const CONTENT: PageContent = {
           'Ame o lugar que você visita: adquira cRECY voluntariamente no comércio local ou no app e ajude a financiar a limpeza real das praias, trilhas e ruas.',
         ctaLabel: 'Apoiar este destino',
         checklist: [
-          'Crie sua carteira rápida em app.recy.life (só precisa de um e-mail).',
+          'Crie sua carteira rápida no App (só precisa de um e-mail).',
           'Adquira cRECY com um comércio parceiro local ou diretamente pelo app.',
           'Gaste nos negócios sustentáveis da cidade ou guarde como marca do seu impacto ambiental.'
         ]
@@ -587,7 +587,7 @@ export const CONTENT: PageContent = {
           'Cooperativas, ONGs e lideranças locais podem atuar como validadores, conferindo vídeos, notas fiscais e pesos dos relatórios para liberar recompensas.',
         ctaLabel: 'Quero ser validador local',
         checklist: [
-          'Crie sua carteira institucional em app.recy.life.',
+          'Crie sua carteira institucional no App.',
           'Na aba "Participar", solicite o perfil de Auditor (Validador).',
           'Use o "Dashboard de Validação" no Modo Light para aprovar relatórios da comunidade.'
         ]
@@ -595,20 +595,20 @@ export const CONTENT: PageContent = {
     ],
     starterTitle: 'Seu roteiro rápido para começar agora:',
     starterSubtitle: 'Selecione um perfil acima para ver os 3 passos exatos para você.',
-    openAppBtn: 'Abrir app.recy.life agora',
+    openAppBtn: 'Abrir o App agora',
     whatsappBotBtn: 'Falar no WhatsApp (D Bot)',
     shareWhatsappBtn: 'Compartilhar no WhatsApp',
     copyLinkBtn: 'Copiar link desta página',
     copiedLinkBtn: 'Link copiado!',
     whatsappShareText:
-      'Olha que legal: conheça a Rede Recy e o cRECY — uma forma simples e independente de manter nosso destino turístico limpo usando o app.recy.life!'
+      'Olha que legal: conheça a Rede Recy e o cRECY — uma forma simples e independente de manter nosso destino turístico limpo usando o App!'
   },
   footer: {
     tagline:
       'Rede Recy • Tecnologia simples e transparente a serviço de destinos turísticos limpos e comunidades independentes.',
     linksTitle: 'Acesso rápido',
     communityTitle: 'Comunidade DeTrash / Recy',
-    appLink: 'Aplicativo Recy (app.recy.life)',
+    appLink: 'App',
     whatsappBotLink: 'Bot WhatsApp (D Bot)',
     copyright: 'Rede Recy • Feito para pessoas reais cuidarem de lugares reais.'
   }

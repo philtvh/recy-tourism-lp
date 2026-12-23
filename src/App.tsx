@@ -294,7 +294,7 @@ export default function App() {
                   <div className="hero-eq-divider">
                     <ArrowDown size={16} />
                     <span className="notranslate" translate="no">
-                      app.recy.life
+                      App
                     </span>
                   </div>
 
@@ -822,7 +822,7 @@ export default function App() {
               <BrandSafeText text={t.footer.copyright} />
             </span>
             <span className="notranslate" translate="no">
-              app.recy.life • PT-BR / EN (Google Translate)
+              App • PT-BR / EN (Google Translate)
             </span>
           </div>
         </div>

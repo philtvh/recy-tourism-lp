@@ -40,7 +40,7 @@ export const LightModeGuide: React.FC<LightModeGuideProps> = ({
   return (
     <div className="guide-shell">
       {/* 4 Step Tabs */}
-      <div className="guide-tabs" role="tablist" aria-label="app.recy.life steps">
+      <div className="guide-tabs" role="tablist" aria-label="App steps">
         {tabs.map((tab) => {
           const isActive = tab.id === activeTab.id;
           return (
@@ -174,7 +174,7 @@ export const LightModeGuide: React.FC<LightModeGuideProps> = ({
           </div>
           {!isDayMode && (
             <div className="phone-theme-caption notranslate" translate="no">
-              app.recy.life • Light + Day Mode
+              App • Light + Day Mode
             </div>
           )}
         </div>
