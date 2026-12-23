@@ -1,7 +1,7 @@
 import React from 'react';
 
 const PROTECTED_TERMS_REGEX =
-  /( ?(?:app\.recy\.life|staking\.recy\.life|tour\.recy\.life|@detrash_org|@detrash\.global|cRECYs|cRECY|RECY|DeTrash|QR Code|DeCripto|PSAV\/VASP|CNPJ|Pix|P2P|Light|BRL|USD) ?)/g;
+  /( ?(?:app\.recy\.life|staking\.recy\.life|tour\.recy\.life|@detrash_org|@detrash\.global|cRECYs|cRECY|RECY|DeTrash|D Bot|WhatsApp|QR Code|DeCripto|PSAV\/VASP|CNPJ|Pix|P2P|Light|BRL|USD) ?)/g;
 
 /**
  * Protects Recy brand names and fixed tokens from awkward machine translation

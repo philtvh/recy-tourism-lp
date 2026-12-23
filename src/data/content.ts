@@ -67,6 +67,7 @@ export interface PageContent {
     lead: string;
     ctaPrimary: string;
     ctaSecondary: string;
+    ctaWhatsappBot: string;
     visualBadge: string;
     visualEquationLeft: string;
     visualEquationRight: string;
@@ -148,6 +149,7 @@ export interface PageContent {
     starterTitle: string;
     starterSubtitle: string;
     openAppBtn: string;
+    whatsappBotBtn: string;
     shareWhatsappBtn: string;
     copyLinkBtn: string;
     copiedLinkBtn: string;
@@ -158,6 +160,7 @@ export interface PageContent {
     linksTitle: string;
     communityTitle: string;
     appLink: string;
+    whatsappBotLink: string;
     copyright: string;
   };
 }
@@ -187,6 +190,7 @@ export const CONTENT: PageContent = {
       'A Rede Recy é uma ferramenta digital gratuita criada para conectar quem separa resíduos, quem recicla ou composta, quem confere a reciclagem e quem quer ver praias, trilhas e ruas sempre limpas. Sem burocracia e sem termos complicados: cada quilo de lixo reciclado e comprovado gera moedas que fortalecem a própria comunidade.',
     ctaPrimary: 'Começar no app.recy.life',
     ctaSecondary: 'Como funciona na prática',
+    ctaWhatsappBot: 'Falar com o D Bot no WhatsApp',
     visualBadge: 'Impacto ambiental comprovado',
     visualEquationLeft: '1 kg de resíduo reciclado',
     visualEquationRight: 'Registro público + recompensa em cRECY',
@@ -592,6 +596,7 @@ export const CONTENT: PageContent = {
     starterTitle: 'Seu roteiro rápido para começar agora:',
     starterSubtitle: 'Selecione um perfil acima para ver os 3 passos exatos para você.',
     openAppBtn: 'Abrir app.recy.life agora',
+    whatsappBotBtn: 'Falar no WhatsApp (D Bot)',
     shareWhatsappBtn: 'Compartilhar no WhatsApp',
     copyLinkBtn: 'Copiar link desta página',
     copiedLinkBtn: 'Link copiado!',
@@ -604,6 +609,7 @@ export const CONTENT: PageContent = {
     linksTitle: 'Acesso rápido',
     communityTitle: 'Comunidade DeTrash / Recy',
     appLink: 'Aplicativo Recy (app.recy.life)',
+    whatsappBotLink: 'Bot WhatsApp (D Bot)',
     copyright: 'Rede Recy • Feito para pessoas reais cuidarem de lugares reais.'
   }
 };

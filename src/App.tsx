@@ -36,7 +36,8 @@ import {
 } from './utils/googleTranslate';
 
 const APP_RECY_URL = 'https://app.recy.life';
-const STAKING_RECY_URL = 'https://staking.recy.life';
+const WHATSAPP_BOT_URL =
+  'https://wa.me/557131801446?text=Ol%C3%A1!%20Quero%20participar%20na%20Rede%20Recy';
 
 export default function App() {
   const [lang, setLang] = useState<Lang>(() => getActiveGoogleTranslateLang());
@@ -253,6 +254,17 @@ export default function App() {
                       <BrandSafeText text={t.section1.ctaSecondary} />
                     </span>
                     <ArrowDown size={17} />
+                  </a>
+                  <a
+                    href={WHATSAPP_BOT_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="btn-whatsapp brand-heading"
+                  >
+                    <MessageCircle size={18} />
+                    <span>
+                      <BrandSafeText text={t.section1.ctaWhatsappBot} />
+                    </span>
                   </a>
                 </div>
               </div>
@@ -689,6 +701,18 @@ export default function App() {
                 </a>
 
                 <a
+                  href={WHATSAPP_BOT_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn-whatsapp brand-heading"
+                >
+                  <MessageCircle size={17} />
+                  <span>
+                    <BrandSafeText text={t.section4.whatsappBotBtn} />
+                  </span>
+                </a>
+
+                <a
                   href={whatsappHref}
                   target="_blank"
                   rel="noreferrer"
@@ -746,11 +770,6 @@ export default function App() {
                   </a>
                 </li>
                 <li>
-                  <a href={STAKING_RECY_URL} target="_blank" rel="noreferrer">
-                    <BrandSafeText text={t.footer.stakingLink} />
-                  </a>
-                </li>
-                <li>
                   <a href="#recy-network">
                     <BrandSafeText text={t.nav.s1} />
                   </a>
@@ -773,6 +792,11 @@ export default function App() {
                 <BrandSafeText text={t.footer.communityTitle} />
               </h4>
               <ul className="footer-links">
+                <li>
+                  <a href={WHATSAPP_BOT_URL} target="_blank" rel="noreferrer">
+                    <BrandSafeText text={t.footer.whatsappBotLink} />
+                  </a>
+                </li>
                 <li>
                   <a href="https://instagram.com/detrash_org" target="_blank" rel="noreferrer">
                     <span>Instagram (PT-BR): </span>
@@ -803,6 +827,20 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      <a
+        href={WHATSAPP_BOT_URL}
+        target="_blank"
+        rel="noreferrer"
+        className="whatsapp-fab brand-heading"
+        aria-label={t.section1.ctaWhatsappBot}
+        title={t.section1.ctaWhatsappBot}
+      >
+        <MessageCircle size={20} />
+        <span className="notranslate" translate="no">
+          D Bot
+        </span>
+      </a>
     </div>
   );
 }
